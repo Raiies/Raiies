@@ -1,58 +1,53 @@
-<div align="center">
+<div align="center">Hi, I'm Youssef Saeed
 
-<img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="60%"/>
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="40%"/>
+AI Student | Aspiring Machine Learning Engineer
 
-# Hey 👋 I'm Youssef Saeed
-### AI Student | Future Machine Learning Engineer 🚀
+Interested in building intelligent systems and practical AI applications.
 
-</div>
+</div>---
+
+About Me
+
+- Computer Science student specializing in Artificial Intelligence.
+- Interested in Machine Learning, Deep Learning, and Reinforcement Learning.
+- Experienced in Python development and AI-based projects.
+- Always learning and building new things.
+
+Technical Skills
+
+Programming: Python, C++
+
+AI & Data: Machine Learning, Deep Learning, Reinforcement Learning, PyTorch, OpenCV, NumPy, Pandas
+
+Development: FastAPI, PyQt5, HTML, CSS, Mesa, REST APIs
+
+Simulation: SUMO, Multi-Agent Systems, MAPPO
+
+Tools: Git, GitHub, Linux, VS Code, Excel, Power BI
+
+Featured Projects
+
+Intelligent Traffic Signal Control
+
+- Multi-Agent Reinforcement Learning using Hierarchical MAPPO.
+- SUMO traffic simulation and FastAPI backend.
+- IEEE ICESS Alexandria award-winning project.
+
+Smart City Waste Management
+
+- Multi-Agent System built with Python and Mesa.
+- Intelligent waste collection and truck allocation.
+- Interactive simulation dashboard.
+
+Currently Learning
+
+- Advanced Machine Learning
+- Deep Learning
+- Computer Vision
+- Reinforcement Learning
 
 ---
 
-## 👨‍💻 About Me
-
-Computer Science student
-Specializing in Artificial Intelligence
-Passionate about problem solving
-Interested in Machine Learning and Deep Learning
-Continuously improving my skills in AI
-
----
-
-## 🚀 Skills & Tools
-
-### Programming Languages
-- Python  
-- C++  
-
-### AI & Data
-- Machine Learning  
-- Deep Learning  
-- Data Science  
-- Pandas  
-- NumPy  
-
-### Tools
-- Git  
-- VS Code  
-- Linux  
-
----
-
-## 📚 Currently Learning
-
-Deep Learning
-Data Analysis
-Reinforcement Learning
-Building AI Projects
-
----
-
-## ⚡ Fun Fact
-
-Coding + Coffee = Productivity ☕💻
-
-<!--img src="https://github.com/SP-XD/SP-XD/blob/main/images/this_page_is.gif?raw=true"  width="40%"/-->
+<div align="center">Building intelligent solutions through code.
 
 </div>
