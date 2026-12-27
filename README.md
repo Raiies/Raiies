@@ -1,65 +1,86 @@
-<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Youssef+Saeed;AI+%26+Machine+Learning+Student;Aspiring+AI+Engineer" />Computer Science Student | Artificial Intelligence
+<div align="center">
+<h1>🚦 Youssef Saeed</h1>
 
-Building intelligent systems and turning ideas into practical applications.
+<p><strong>Teaching machines to learn, one reward at a time</strong></p>
 
-</div>---
+[![Followers](https://img.shields.io/github/followers/Raiies?style=for-the-badge&logo=github&logoColor=white&label=Followers)](https://github.com/Raiies)
+[![Stars](https://img.shields.io/github/stars/Raiies?style=for-the-badge&logo=github&logoColor=white&label=Stars)](https://github.com/Raiies?tab=repositories)
+![Focus](https://img.shields.io/badge/Focus-Artificial_Intelligence-4B275F?style=for-the-badge)
+![Learning](https://img.shields.io/badge/Learning-Deep_RL-f97316?style=for-the-badge)
 
-About Me
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-- Computer Science student specializing in Artificial Intelligence.
-- Interested in Machine Learning, Deep Learning, and Reinforcement Learning.
-- Building AI applications and intelligent multi-agent systems.
-- Passionate about problem-solving and software development.
+🤖 AI student and future Machine Learning Engineer.
 
-Tech Stack
+[👨‍💻 About Me](#about-me) · [🚀 Projects](#projects) · [⚙️ How It Works](#how-it-works) · [🧰 Tech Stack](#tech-stack)
 
-Programming Languages
+</div>
 
-"Python" (https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-"C++" (https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+## About Me
 
-AI & Data Science
+I'm a Computer Science student specializing in Artificial Intelligence. I enjoy problem solving and I'm interested in Machine Learning, Deep Learning and Reinforcement Learning.
 
-"PyTorch" (https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-"OpenCV" (https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-"NumPy" (https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-"Pandas" (https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+<table>
+<tr>
+<td width="50%" valign="top">
+<p align="center"><strong>Profile Overview</strong></p>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Raiies&theme=tokyonight" alt="Profile overview"/>
+</td>
+<td width="50%" valign="top">
+<p align="center"><strong>Contribution Streak</strong></p>
+<img src="https://streak-stats.demolab.com?user=Raiies&theme=tokyonight&hide_border=true" alt="Contribution streak"/>
+</td>
+</tr>
+</table>
 
-Development & Tools
+## Projects
 
-"FastAPI" (https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-"Git" (https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-"GitHub" (https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-"Linux" (https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+| Project | What it is | Built with |
+|---|---|---|
+| 🚦 **Traffic Signal Control** | Multi-agent RL agents that control traffic lights | Python, SUMO, PyQt5, FastAPI |
+| 📱 **SStudent** (in progress) | Social app for students: posts, messaging, trending songs | Flutter, Firebase |
 
-Other Technologies
+### Algorithms I'm Experimenting With
 
-"PyQt5" "Mesa" "Solara" "SUMO" "MAPPO" "HTML" "CSS" "Excel" "Power BI"
+| Algorithm | Idea |
+|---|---|
+| **IPPO** | Each agent learns independently |
+| **MAPPO** | Agents train with a shared, centralized critic |
+| **GAT variants** | Agents use graph attention to weigh their neighbors |
 
----
+## How It Works
 
-Featured Projects
+```mermaid
+flowchart LR
+    S["🛣️ SUMO simulation"] -->|TraCI: traffic state| A["🤖 RL agents"]
+    A -->|signal actions| S
+    S -->|reward| A
+    A --> B["⚡ FastAPI backend"]
+    B --> D["📊 PyQt5 dashboard"]
+```
 
-Traffic Signal Control using Multi-Agent Reinforcement Learning
+Each intersection is controlled by an agent. The agents are evaluated against a Webster-Pressure baseline.
 
-- Hierarchical MAPPO architecture.
-- SUMO traffic simulation.
-- FastAPI backend and interactive dashboard.
-- Award-winning project at IEEE ICESS Alexandria.
+## Tech Stack
 
-Smart City Waste Management
+| Area | Tools |
+|---|---|
+| **Languages** | Python, C++ |
+| **AI & Data** | Machine Learning, Deep Learning, Data Science, Pandas, NumPy |
+| **Tools** | Git, VS Code, Linux |
 
-- Python-based Multi-Agent System.
-- Mesa simulation framework.
-- Contract Net Protocol for intelligent waste collection.
-- Interactive simulation dashboard.
+## What's New
 
----
+- 🧪 Comparing multiple RL algorithms for traffic control
+- 📚 Studying Deep Learning, Data Analysis and Reinforcement Learning
 
-GitHub Statistics
+<div align="center">
 
-<div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=Raiies&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" /><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raiies&layout=compact&theme=tokyonight&hide_border=true" /></div>---
+**Coding + Coffee = Productivity ☕💻**
 
-<div align="center">Let's Build Something Intelligent.
-
-<img src="https://komarev.com/ghpvc/?username=Raiies&style=flat-square&color=38BDF8&label=PROFILE+VIEWS" /></div>
+</div>
