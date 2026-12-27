@@ -62,10 +62,10 @@ Agents that learn to control traffic lights in a simulated road network.
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_USERNAME&theme=tokyonight" width="90%" alt="Profile summary"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Raiies&theme=tokyonight" width="90%" alt="Profile summary"/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=YOUR_USERNAME&theme=tokyonight" width="44%" alt="Languages by repository"/>
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" width="52%" alt="Contribution streak"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Raiies&theme=tokyonight" width="44%" alt="Languages by repository"/>
+<img src="https://streak-stats.demolab.com?user=Raiies&theme=tokyonight&hide_border=true" width="52%" alt="Contribution streak"/>
 
 <br/><br/>
 
