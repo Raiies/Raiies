@@ -36,8 +36,8 @@ I'm a Computer Science student specializing in Artificial Intelligence. I enjoy 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Raiies&theme=tokyonight" alt="Profile overview"/>
 </td>
 <td width="50%" valign="top">
-<p align="center"><strong>Contribution Streak</strong></p>
-<img src="https://streak-stats.demolab.com?user=Raiies&theme=tokyonight&hide_border=true" alt="Contribution streak"/>
+<p align="center"><strong>GitHub Stats</strong></p>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Raiies&theme=tokyonight" alt="GitHub stats"/>
 </td>
 </tr>
 </table>
