@@ -4,6 +4,13 @@
 
 ❄️ 🎄 ❄️ 🎁 ❄️ ⛄ ❄️ 🎅 ❄️ 🦌 ❄️ 🔔 ❄️
 
+<br/><br/>
+
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/500px-Xmas_tree_animated.gif" width="30%" alt="Blinking Christmas tree"/>
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Christmas_snow_animation.gif" width="30%" alt="Falling snow"/>
+
+<br/><br/>
+
 <img src="https://readme-typing-svg.demolab.com?font=Mountains+of+Christmas&weight=700&size=30&duration=3000&pause=800&color=E63946&center=true&vCenter=true&width=700&height=60&lines=Ho+ho+ho!+I'm+Youssef+%F0%9F%8E%85;Future+Machine+Learning+Engineer+%F0%9F%8E%84;Training+agents+under+the+snow+%E2%9D%84%EF%B8%8F;Coding+%2B+Hot+Chocolate+%3D+Magic+%E2%98%95" alt="Christmas typing intro"/>
 
 </div>
@@ -71,4 +78,14 @@ flowchart LR
 
 <div align="center">
 
-<img
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Raiies&theme=dracula" width="90%" alt="Profile summary"/>
+
+<img src="https://streak-stats.demolab.com?user=Raiies&theme=dark&hide_border=true&ring=E63946&fire=FFD700&currStreakLabel=2ECC71" width="60%" alt="Contribution streak"/>
+
+<br/><br/>
+
+### ✨ Happy holidays, and happy new year 2027! ✨
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B6E4F,50:C1121F,100:8B0000&height=130&section=footer&animation=twinkling" width="100%" alt=""/>
+
+</div>
