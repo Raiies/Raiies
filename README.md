@@ -6,7 +6,7 @@
 
 <br/>
 
-<img src="./traffic.svg" width="90%" alt="Two AI agents controlling traffic lights"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2000&pause=1500&color=7DF9C6&background=0B1520&center=true&vCenter=true&multiline=true&width=600&height=150&lines=%24+python+train.py+--agents+traffic_lights;agent_A%3A+%F0%9F%94%B4+%E2%86%92+%F0%9F%9F%A2++queue+cleared;agent_B%3A+%F0%9F%9F%A2+%E2%86%92+%F0%9F%94%B4++coordinating...;reward+goes+up.+coffee+goes+down+%E2%98%95" alt="Animated training terminal"/>
 
 </div>
 
@@ -33,6 +33,16 @@ class Youssef:
 ### Multi-Agent RL Traffic Signal Control
 
 Agents that learn to control traffic lights in a simulated road network.
+
+```mermaid
+flowchart LR
+    E(["🛣️ SUMO roads"]) -->|observe| A["🤖 Agent A"]
+    E -->|observe| B["🤖 Agent B"]
+    A -->|switch lights| E
+    B -->|switch lights| E
+    E -.->|reward| A
+    E -.->|reward| B
+```
 
 - 🧠 **Algorithms:** MAPPO and IPPO, with GAT-based variants
 - 🛣️ **Simulation:** SUMO + TraCI
@@ -68,8 +78,6 @@ Agents that learn to control traffic lights in a simulated road network.
 <img src="https://streak-stats.demolab.com?user=Raiies&theme=tokyonight&hide_border=true" width="52%" alt="Contribution streak"/>
 
 <br/><br/>
-
-<img src="./network.svg" width="80%" alt="Animated neural network"/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c9ff,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt=""/>
 
