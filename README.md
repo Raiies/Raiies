@@ -6,7 +6,7 @@
 
 <br/>
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="45%" alt="Coding animation"/>
+<img src="./traffic.svg" width="90%" alt="Two AI agents controlling traffic lights"/>
 
 </div>
 
@@ -69,7 +69,7 @@ Agents that learn to control traffic lights in a simulated road network.
 
 <br/><br/>
 
-<img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="50%" alt="Thanks for visiting"/>
+<img src="./network.svg" width="80%" alt="Animated neural network"/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c9ff,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt=""/>
 
